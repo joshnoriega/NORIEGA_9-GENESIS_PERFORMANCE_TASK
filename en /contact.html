@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact &amp; Feedback | My English Folder</title>
+  <title>Contact | Josh's TLE Portfolio</title>
   <style>
     body {
-      font-family: Georgia, serif;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       line-height: 1.6;
       max-width: 800px;
       margin: 40px auto;
       padding: 0 20px;
-      background-color: #fdfbf7;
+      background-color: #f4f7f9;
       color: #2c3e50;
     }
     nav {
       margin-bottom: 20px;
       padding-bottom: 10px;
-      border-bottom: 1px solid #dcdde1;
+      border-bottom: 1px solid #d1d8e0;
     }
     nav a {
-      color: #8b0000;
+      color: #0984e3;
       text-decoration: none;
       font-weight: bold;
       margin-right: 15px;
@@ -29,17 +29,24 @@
       text-decoration: underline;
     }
     header {
-      border-bottom: 2px solid #8b0000;
+      border-bottom: 2px solid #0984e3;
       padding-bottom: 10px;
       margin-bottom: 25px;
     }
     h1 {
-      color: #8b0000;
+      color: #0984e3;
       margin-bottom: 5px;
+    }
+    .info-box {
+      background: #ffffff;
+      border-left: 4px solid #0984e3;
+      padding: 12px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
     }
     .form-box {
       background: #ffffff;
-      border-left: 4px solid #8b0000;
+      border-left: 4px solid #0984e3;
       padding: 20px;
       box-shadow: 0 1px 3px rgba(0,0,0,0.1);
     }
@@ -63,7 +70,7 @@
     }
     button {
       margin-top: 18px;
-      background-color: #8b0000;
+      background-color: #0984e3;
       color: #ffffff;
       border: none;
       padding: 10px 20px;
@@ -74,41 +81,45 @@
       cursor: pointer;
     }
     button:hover {
-      background-color: #660000;
+      background-color: #0769b5;
     }
   </style>
 </head>
 <body>
 
   <nav>
-    <a href="index.html">Home (Folder)</a>
+    <a href="index.html">Home</a>
     <a href="about.html">About Me</a>
-    <a href="essay1.html">Featured Essay</a>
+    <a href="project1.html">TLE Lesson</a>
     <a href="contact.html">Contact</a>
   </nav>
 
   <header>
-    <h1>Contact &amp; Class Feedback</h1>
-    <p>Leave a comment or suggestion about my English portfolio.</p>
+    <h1>Contact &amp; Website Feedback</h1>
+    <p>Send a message or leave feedback for my TLE web design project.</p>
   </header>
 
+  <section class="info-box">
+    <p><strong>Student:</strong> Josh | <strong>Section:</strong> Genesis | <strong>Subject:</strong> TLE (ICT)</p>
+  </section>
+
   <section class="form-box">
-    <form action="#" method="post">
+    <form action="#" method="post" onsubmit="alert('Thank you! Your message has been recorded.'); return false;">
       <label for="name">Your Name:</label>
-      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
 
       <label for="email">Email Address:</label>
       <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
-      <label for="topic">Reason for Message:</label>
+      <label for="topic">Message Topic:</label>
       <select id="topic" name="topic">
-        <option value="feedback">Essay or Portfolio Feedback</option>
-        <option value="question">Question About a Lesson</option>
-        <option value="other">Other</option>
+        <option value="feedback">Website Design Feedback</option>
+        <option value="grade">TLE Project Evaluation</option>
+        <option value="question">Question About My Code</option>
       </select>
 
       <label for="message">Message:</label>
-      <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      <textarea id="message" name="message" rows="5" placeholder="Write your comment or suggestion here..." required></textarea>
 
       <button type="submit">Send Message</button>
     </form>
